@@ -7,8 +7,7 @@ No. => Good bye.
 
 # `Scheme Dojo Final Chance`
 
-We decided you can not become an engineer.
-But, we prepare final chance to you.
+We prepared final chance to you.
 
 ## Understand Chapter 10 until one month.
 
