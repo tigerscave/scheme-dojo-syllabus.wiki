@@ -1,10 +1,9 @@
 # Scheme Dojo Final Chance
 
-
-
 ## Understand Chapter 10 until one month.
 
-- NO QUESTION.
+- YOU CAN ASK US BUT ONLY FROM SLACK.
+- NO DIRECT LESSON.
 - COMMIT PUSH BUT NO REVIEW FROM US.
 - FINAL EXAM ON ONE MONTH LATER.
 
