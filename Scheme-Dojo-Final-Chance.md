@@ -1,4 +1,11 @@
-# Scheme Dojo Final Chance
+# Q1. DO YOU WANT TO BE AN ENGINEER?
+
+Yes. => Go to Q2.
+
+No. => Good bye.
+
+
+# Q2. Scheme Dojo Final Chance
 
 ## Understand Chapter 10 until one month.
 
