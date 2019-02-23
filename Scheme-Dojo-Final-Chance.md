@@ -7,3 +7,5 @@
 - FINAL EXAM ON ONE MONTH LATER.
 
 ## OR GOOD BYE.
+
+- https://www.google.com/search?q=how+to+become+an+engineer&oq=how+to+become+an+engineer&aqs=chrome..69i57.5787j0j1&sourceid=chrome&ie=UTF-8
